@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Doctor Appointment - Abul Kalam Memorial Hospital</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>Dr. Abul Kalam Memorial Hospital</h1>
+      <p>Shohratgarh, Siddharthnagar (U.P.)</p>
+    </div>
+
+    <div class="form-box">
+      <label>Doctor's Name</label>
+      <select id="doctorName">
+        <option value="Dr. Mohd Wasim">Dr. Mohd Wasim</option>
+        <option value="Dr. Mohd Fahim">Dr. Mohd Fahim</option>
+        <option value="Dr. Mohd Nadim" selected>Dr. Mohd Nadim</option>
+      </select>
+
+      <label>Patient Name</label>
+      <input type="text" id="patientName" placeholder="Enter full name" required />
+
+      <label>Select Date</label>
+      <input type="date" id="appointmentDate" required />
+
+      <label>Select Time Slot</label>
+      <div class="slots" id="slots"></div>
+
+      <button id="bookBtn">
+        Book Appointment & Download Slip
+      </button>
+    </div>
+
+    <h2>Today's Booked Appointments</h2>
+    <ul id="appointmentList"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
